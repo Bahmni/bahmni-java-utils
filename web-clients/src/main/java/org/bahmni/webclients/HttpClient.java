@@ -9,7 +9,10 @@
 
 package org.bahmni.webclients;
 
-import org.apache.http.*;
+import org.apache.http.HttpEntity;
+import org.apache.http.HttpResponse;
+import org.apache.http.HttpStatus;
+import org.apache.http.StatusLine;
 import org.apache.http.util.EntityUtils;
 
 import java.io.IOException;
