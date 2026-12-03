@@ -48,6 +48,10 @@ public class HttpClient {
         return authenticator.getRequestDetails(uri).getClientCookies();
     }
 
+    public ClientCookies refreshCookies(URI uri) {
+        return authenticator.refreshRequestDetails(uri).getClientCookies();
+    }
+
     public String get(URI uri) {
         return executeWithAuthRetry(HttpMethod.GET, uri, null, new HttpHeaders());
     }
